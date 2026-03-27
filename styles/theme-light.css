@@ -1,0 +1,15 @@
+/*
+   TechZone — Light theme
+*/
+
+:root {
+  --color-bg: #f5f3ff;
+  --color-surface: #ffffff;
+  --color-surface-2: #f0ebff;
+  --color-text: #18102b;
+  --color-contrast-on-accent: #f5f3ff;
+  --color-muted: rgba(24, 16, 43, 0.72);
+  --color-border: rgba(24, 16, 43, 0.14);
+  --cart-icon-filter: none;
+}
+

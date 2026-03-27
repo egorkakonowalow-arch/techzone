@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechZone — профиль</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/theme-dark.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/pages.css" />
+  </head>
+  <body>
+    <!-- =====================
+         Header
+         ===================== -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="index.html" aria-label="TechZone — главная">
+            <span class="brand__name">
+              <span class="brand__title">TechZone</span>
+              <span class="brand__subtitle">маркетплейс электроники</span>
+            </span>
+          </a>
+
+          <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+
+          <nav class="nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="index.html#quick-search">Поиск</a></li>
+              <li><a class="nav__link" href="catalog.html">Каталог товаров</a></li>
+              <li><a class="nav__link" href="profile.html">Личный кабинет</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <div class="icon-btn" aria-label="Корзина">
+              <img src="icon/bag_15635085.png" alt="" aria-hidden="true" />
+              <span class="badge" id="cart-count" aria-label="Товаров в корзине">0</span>
+            </div>
+
+            <label class="burger" for="nav-toggle" aria-label="Открыть или закрыть меню">
+              <span class="burger__lines" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <!-- =====================
+             Profile
+             ===================== -->
+        <h1 class="page-title">Профиль</h1>
+
+        <div class="two-col">
+          <section class="form" aria-label="Данные пользователя">
+            <div style="display: flex; gap: 14px; align-items: center">
+              <img
+                src="users/placeholder1.png"
+                alt="Аватар пользователя"
+                width="72"
+                height="72"
+                style="border-radius: 18px; border: 1px solid var(--color-border)"
+              />
+              <div>
+                <div style="font-weight: 800; font-size: 18px">Пользователь</div>
+                <div class="footer-text">user@techzone.example</div>
+              </div>
+            </div>
+
+            <div style="height: 10px"></div>
+
+            <div class="footer-text">
+              Здесь отображаются данные профиля. Для входа используйте страницу <a href="login.html">входа</a>.
+            </div>
+          </section>
+
+          <section class="form" aria-label="Панель действий">
+            <h2 style="margin: 0">Действия</h2>
+            <a class="btn btn--primary" href="catalog.html">Перейти в каталог</a>
+            <a class="btn btn--ghost" href="admin.html">Админ-панель</a>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- =====================
+         Footer
+         ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 class="footer-title">Контакты</h3>
+            <p class="footer-text">Телефон: 8-800-999-55-99</p>
+            <p class="footer-text">e-mail: tech@zone.ru</p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Разделы</h3>
+            <ul class="footer-links">
+              <li><a href="#" aria-label="Клиентам">Клиентам</a></li>
+              <li><a href="#" aria-label="Партнёрам">Партнёрам</a></li>
+              <li><a href="#" aria-label="О нас">О нас</a></li>
+              <li><a href="#" aria-label="Контакты">Контакты</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Навигация по сайту</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="register.html">Регистрация</a></li>
+              <li><a href="login.html">Авторизация</a></li>
+              <li><a href="profile.html">Личный кабинет</a></li>
+              <li><a href="index.html#quick-search">Поиск</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/cart.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechZone — админ-панель</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/theme-dark.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/pages.css" />
+  </head>
+  <body>
+    <!-- =====================
+         Header
+         ===================== -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="index.html" aria-label="TechZone — главная">
+            <span class="brand__name">
+              <span class="brand__title">TechZone</span>
+              <span class="brand__subtitle">маркетплейс электроники</span>
+            </span>
+          </a>
+
+          <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+
+          <nav class="nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="index.html#quick-search">Поиск</a></li>
+              <li><a class="nav__link" href="catalog.html">Каталог товаров</a></li>
+              <li><a class="nav__link" href="profile.html">Личный кабинет</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <div class="icon-btn" aria-label="Корзина">
+              <img src="icon/bag_15635085.png" alt="" aria-hidden="true" />
+              <span class="badge" id="cart-count" aria-label="Товаров в корзине">0</span>
+            </div>
+
+            <label class="burger" for="nav-toggle" aria-label="Открыть или закрыть меню">
+              <span class="burger__lines" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <!-- =====================
+             Admin panel
+             ===================== -->
+        <h1 class="page-title">Админ-панель</h1>
+
+        <div class="two-col">
+          <section class="form" aria-label="Добавление устройства">
+            <!-- =====================
+                 Форма добавления устройства
+                 ===================== -->
+            <h2 style="margin: 0">Добавить устройство</h2>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+              <div class="field">
+                <label class="field__label" for="device-name">Название гаджета/устройства</label>
+                <input class="field__input" id="device-name" name="name" type="text" required minlength="2" />
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="device-category">Категория</label>
+                <select class="field__input" id="device-category" name="category" required>
+                  <option value="" selected disabled>Выберите категорию</option>
+                  <option value="laptop">Ноутбук</option>
+                  <option value="keyboard">Клавиатура</option>
+                  <option value="mouse">Мышь</option>
+                  <option value="console">Консоль</option>
+                  <option value="home">Умный дом</option>
+                  <option value="other">Другое</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="device-image">Изображение</label>
+                <input class="field__input" id="device-image" name="image" type="file" accept="image/*" required />
+                <div class="field__hint">Загрузите изображение устройства.</div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="device-brand">Компания‑бренд</label>
+                <input class="field__input" id="device-brand" name="brand" type="text" required />
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="device-desc">Описание</label>
+                <textarea class="field__input" id="device-desc" name="description" rows="4" required></textarea>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="device-price">Стоимость</label>
+                <input class="field__input" id="device-price" name="price" type="number" inputmode="numeric" min="0" step="1" required />
+              </div>
+
+              <button class="btn btn--primary" type="submit">Добавить</button>
+            </form>
+          </section>
+
+          <section class="form" aria-label="Управление товарами">
+            <h2 style="margin: 0">Товары</h2>
+            <p class="footer-text">Список добавленных товаров.</p>
+
+            <div style="overflow: auto; border: 1px solid var(--color-border); border-radius: 12px">
+              <table style="width: 100%; border-collapse: collapse; min-width: 520px">
+                <thead>
+                  <tr>
+                    <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--color-border)">Товар</th>
+                    <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--color-border)">Цена</th>
+                    <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--color-border)">Статус</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--color-border)">Игровой ноутбук</td>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--color-border)">129 990 ₽</td>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--color-border)">Активен</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--color-border)">Чайник электрический</td>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--color-border)">3 490 ₽</td>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--color-border)">Активен</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- =====================
+         Footer
+         ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 class="footer-title">Контакты</h3>
+            <p class="footer-text">Телефон: 8-800-999-55-99</p>
+            <p class="footer-text">e-mail: tech@zone.ru</p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Разделы</h3>
+            <ul class="footer-links">
+              <li><a href="#" aria-label="Клиентам">Клиентам</a></li>
+              <li><a href="#" aria-label="Партнёрам">Партнёрам</a></li>
+              <li><a href="#" aria-label="О нас">О нас</a></li>
+              <li><a href="#" aria-label="Контакты">Контакты</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Навигация по сайту</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="register.html">Регистрация</a></li>
+              <li><a href="login.html">Авторизация</a></li>
+              <li><a href="profile.html">Личный кабинет</a></li>
+              <li><a href="index.html#quick-search">Поиск</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/cart.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,43 @@
+/* ===============================
+   TechZone — дизайн‑токены сайта
+   =============================== */
+
+:root {
+  /* Цвета (по ТЗ) */
+  --color-accent: #834dfb;
+  --color-accent-yellow: #f0e100;
+  --color-bg: #18102b;
+
+  /* Нейтральные оттенки */
+  --color-surface: #20173a;
+  --color-surface-2: #251d49;
+  --color-text: #f5f3ff;
+  --color-contrast-on-accent: #f5f3ff;
+  --color-muted: rgba(245, 243, 255, 0.72);
+  --color-border: rgba(245, 243, 255, 0.14);
+
+  /* Состояния (успех/ошибка) */
+  --color-success: #4ade80;
+  --color-danger: #ef4444;
+
+  /* Типографика */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+
+  /* Ограничения по ширине */
+  --container-max: 1120px;
+  --container-pad: 16px;
+
+  /* Скругления */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+
+  /* Тени */
+  --shadow-1: 0 10px 24px rgba(0, 0, 0, 0.35);
+
+  /* Анимация и длительности */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-1: 180ms;
+  --dur-2: 260ms;
+}
+

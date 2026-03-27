@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechZone — маркетплейс электроники</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/theme-dark.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/pages.css" />
+  </head>
+  <body>
+    <!-- =====================
+         Header
+         ===================== -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="index.html" aria-label="TechZone — главная">
+            <span class="brand__name">
+              <span class="brand__title">TechZone</span>
+              <span class="brand__subtitle">маркетплейс электроники</span>
+            </span>
+          </a>
+
+          <!-- Mobile menu: checkbox -->
+          <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+
+          <nav class="nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+              <li>
+                <a class="nav__link" href="#quick-search">Поиск</a>
+              </li>
+              <li>
+                <a class="nav__link" href="catalog.html">Каталог товаров</a>
+              </li>
+              <li>
+                <a class="nav__link" href="profile.html">Личный кабинет</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <!-- Theme switch (no JS): to light page -->
+            <a class="btn btn--ghost" href="index_light.html" aria-label="Переключить на светлую тему">
+              Светлая тема
+            </a>
+
+            <!-- Cart (counter will be updated by minimal JS) -->
+            <div class="icon-btn" aria-label="Корзина">
+              <img src="icon/bag_15635085.png" alt="" aria-hidden="true" />
+              <span class="badge" id="cart-count" aria-label="Товаров в корзине">0</span>
+            </div>
+
+            <label class="burger" for="nav-toggle" aria-label="Открыть или закрыть меню">
+              <span class="burger__lines" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- =====================
+           Hero banner
+           ===================== -->
+      <section class="hero">
+        <div class="container">
+          <h2 class="hero-heading">Хиты продаж</h2>
+
+          <!-- =====================
+               Hits slider (CSS only)
+               ===================== -->
+          <section class="hits" aria-label="Слайдер: хиты продаж">
+            <input class="hits__radio" type="radio" name="hits" id="hit-1" checked />
+            <input class="hits__radio" type="radio" name="hits" id="hit-2" />
+            <input class="hits__radio" type="radio" name="hits" id="hit-3" />
+
+            <div class="hits__viewport">
+              <div class="hits__track" aria-live="polite">
+                <!-- Slide 1 -->
+                <article class="hits__slide" aria-label="Слайд 1: Механическая клавиатура RGB">
+                  <img
+                    class="hits__img"
+                    src="Infograf1/Клавиатура DarkProject_x_VSCODE.jpg"
+                    alt=""
+                    loading="eager"
+                  />
+                  <div class="hits__overlay">
+                    <div class="hero-badge">Хит продаж</div>
+                    <div class="hits__meta">
+                      <div class="hits__cta">
+                        <div class="hits__price">9 990 ₽</div>
+                        <button
+                          class="btn btn--primary"
+                          type="button"
+                          data-add-to-cart
+                          data-product-id="hit-keyboard"
+                          data-cart-label="Купить"
+                        >
+                          Купить
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Slide 2 -->
+                <article class="hits__slide" aria-label="Слайд 2: Игровая мышь Razer Edition">
+                  <img
+                    class="hits__img"
+                    src="Infograf1/МЫшь_RAZERxGenshin_Impact.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <div class="hits__overlay">
+                    <div class="hero-badge">Хит продаж</div>
+                    <div class="hits__meta">
+                      <div class="hits__cta">
+                        <div class="hits__price">7 500 ₽</div>
+                        <button
+                          class="btn btn--primary"
+                          type="button"
+                          data-add-to-cart
+                          data-product-id="hit-mouse"
+                          data-cart-label="Купить"
+                        >
+                          Купить
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Slide 3 -->
+                <article class="hits__slide" aria-label="Слайд 3: Игровая консоль Nintendo Switch 2">
+                  <img
+                    class="hits__img"
+                    src="Infograf1/NintenfoSwitch2.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <div class="hits__overlay">
+                    <div class="hero-badge">Хит продаж</div>
+                    <div class="hits__meta">
+                      <div class="hits__cta">
+                        <div class="hits__price">24 500 ₽</div>
+                        <button
+                          class="btn btn--primary"
+                          type="button"
+                          data-add-to-cart
+                          data-product-id="hit-switch"
+                          data-cart-label="Купить"
+                        >
+                          Купить
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="hits__arrows" aria-hidden="true">
+              <label class="hits__arrow hits__arrow--prev" for="hit-3"><span>‹</span></label>
+              <label class="hits__arrow hits__arrow--next" for="hit-2"><span>›</span></label>
+
+              <label class="hits__arrow hits__arrow--prev" for="hit-1"><span>‹</span></label>
+              <label class="hits__arrow hits__arrow--next" for="hit-3"><span>›</span></label>
+
+              <label class="hits__arrow hits__arrow--prev" for="hit-2"><span>‹</span></label>
+              <label class="hits__arrow hits__arrow--next" for="hit-1"><span>›</span></label>
+            </div>
+
+            <div class="hits__dots" aria-label="Навигация по слайдам">
+              <label class="hits__dot" for="hit-1"><span class="sr-only">Слайд 1</span></label>
+              <label class="hits__dot" for="hit-2"><span class="sr-only">Слайд 2</span></label>
+              <label class="hits__dot" for="hit-3"><span class="sr-only">Слайд 3</span></label>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- =====================
+           Quick search
+           ===================== -->
+      <section class="section" id="quick-search">
+        <div class="container">
+          <div class="quick-search">
+            <h2 class="quick-search__title">Быстрый поиск</h2>
+
+            <form class="search-row" action="catalog.html" method="get">
+              <label class="sr-only" for="q">Введите запрос</label>
+              <input
+                class="field__input"
+                id="q"
+                name="q"
+                type="search"
+                placeholder="Например: ноутбук, чайник, пылесос…"
+              />
+              <button class="btn btn--primary" type="submit">Найти</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================
+           Benefits infographic
+           ===================== -->
+      <section class="section">
+        <div class="container">
+          <div class="benefits">
+            <h2 class="benefits__title">Наши преимущества</h2>
+
+            <div class="benefits-grid">
+              <article class="benefit">
+                <div>
+                  <p class="benefit__name">Привлекательные цены</p>
+                  <p class="benefit__desc">Подбираем выгодные предложения</p>
+                </div>
+              </article>
+
+              <article class="benefit">
+                <div>
+                  <p class="benefit__name">Ежемесячные акции</p>
+                  <p class="benefit__desc">Скидки и специальные условия</p>
+                </div>
+              </article>
+
+              <article class="benefit">
+                <div>
+                  <p class="benefit__name">Круглосуточная поддержка</p>
+                  <p class="benefit__desc">Поможем 24/7</p>
+                </div>
+              </article>
+
+              <article class="benefit">
+                <div>
+                  <p class="benefit__name">Быстрая доставка</p>
+                  <p class="benefit__desc">Удобные сроки получения</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================
+           Partners
+           ===================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <h2>Наши партнёры</h2>
+            <p>Бренды, с которыми мы работаем</p>
+          </div>
+
+          <div class="partners" aria-label="Логотипы партнёров">
+            <img class="partners__logo" src="logo/Razer-logo.png" alt="Razer" loading="lazy" />
+            <img class="partners__logo" src="logo/Kingston-logo.png" alt="Kingston" loading="lazy" />
+            <img class="partners__logo" src="logo/AOC-logo-500x264.png" alt="AOC" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================
+           Popular products
+           ===================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <h2>Популярные товары</h2>
+            <p>Выбор покупателей TechZone</p>
+          </div>
+
+          <div class="grid grid--4">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Ноутбук.png" alt="Игровой ноутбук" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Игровой ноутбук</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">129 990 ₽</div>
+                  <button
+                    class="btn btn--primary"
+                    type="button"
+                    data-add-to-cart
+                    data-product-id="laptop"
+                    data-cart-label="В корзину"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Чайник.jpg" alt="Чайник электрический" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Чайник электрический</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">3 490 ₽</div>
+                  <button
+                    class="btn btn--primary"
+                    type="button"
+                    data-add-to-cart
+                    data-product-id="kettle"
+                    data-cart-label="В корзину"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Пылесос.jpg" alt="Пылесос" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Пылесос</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">8 990 ₽</div>
+                  <button
+                    class="btn btn--primary"
+                    type="button"
+                    data-add-to-cart
+                    data-product-id="vacuum"
+                    data-cart-label="В корзину"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Колонка.png" alt="Умная колонка" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Умная колонка</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">6 990 ₽</div>
+                  <button
+                    class="btn btn--primary"
+                    type="button"
+                    data-add-to-cart
+                    data-product-id="speaker"
+                    data-cart-label="В корзину"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Термос.jpg" alt="Термос" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Термос</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">1 990 ₽</div>
+                  <button class="btn btn--primary" type="button" data-add-to-cart data-product-id="thermos" data-cart-label="В корзину">
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Очиститель воздуха.jpg" alt="Очиститель воздуха" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Очиститель воздуха</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">12 990 ₽</div>
+                  <button class="btn btn--primary" type="button" data-add-to-cart data-product-id="air-purifier" data-cart-label="В корзину">
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/увлажнитель воздуха.jpg" alt="Увлажнитель воздуха" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Увлажнитель воздуха</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">7 990 ₽</div>
+                  <button class="btn btn--primary" type="button" data-add-to-cart data-product-id="humidifier" data-cart-label="В корзину">
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Умный вентилятор.jpg" alt="Умный вентилятор" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Умный вентилятор</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">5 490 ₽</div>
+                  <button class="btn btn--primary" type="button" data-add-to-cart data-product-id="smart-fan-1" data-cart-label="В корзину">
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Умный вентилятор 2.jpg" alt="Умный вентилятор (модель 2)" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Умный вентилятор (модель 2)</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">5 990 ₽</div>
+                  <button class="btn btn--primary" type="button" data-add-to-cart data-product-id="smart-fan-2" data-cart-label="В корзину">
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="Infograf/Пылесос 2.jpg" alt="Пылесос (модель 2)" loading="lazy" />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Пылесос (модель 2)</h3>
+                <div class="product-card__actions">
+                  <div class="product-card__price">9 490 ₽</div>
+                  <button class="btn btn--primary" type="button" data-add-to-cart data-product-id="vacuum-2" data-cart-label="В корзину">
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================
+         Footer
+         ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 class="footer-title">Контакты</h3>
+            <p class="footer-text">Телефон: 8-800-999-55-99</p>
+            <p class="footer-text">e-mail: tech@zone.ru</p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Разделы</h3>
+            <ul class="footer-links">
+              <li><a href="#" aria-label="Клиентам">Клиентам</a></li>
+              <li><a href="#" aria-label="Партнёрам">Партнёрам</a></li>
+              <li><a href="#" aria-label="О нас">О нас</a></li>
+              <li><a href="#" aria-label="Контакты">Контакты</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Навигация по сайту</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="register.html">Регистрация</a></li>
+              <li><a href="login.html">Авторизация</a></li>
+              <li><a href="profile.html">Личный кабинет</a></li>
+              <li><a href="index.html#quick-search">Поиск</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts (minimal, only for cart) -->
+    <script src="scripts/cart.js"></script>
+  </body>
+</html>
+
